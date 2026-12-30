@@ -1,5 +1,5 @@
 [build]
-  command = "pnpm run build && pnpm run db:migrate"
+  command = "pnpm -w build && pnpm run build && pnpm run db:migrate"
   publish = "public"
 
 [build.environment]
